@@ -1,0 +1,58 @@
+# ===== Laravel / PHP =====
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+/.env
+/.env.backup
+/.env.production
+/.phpunit.cache
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+database/database.sqlite
+public/build
+public/hot
+public/mix-manifest.json
+public/storage
+storage/*.key
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+!storage/framework/cache/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
+
+# ===== Frontend (Vue / Node) =====
+/dist/
+/.vite/
+*.local
+
+# ===== Agente local (Kotlin / Ktor / JVM) =====
+.gradle/
+build/
+out/
+*.class
+*.jar
+*.war
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ===== Logs / temporales =====
+*.log
