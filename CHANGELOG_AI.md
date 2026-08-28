@@ -20,4 +20,5 @@ Files:
 
 Important:
 - Se aplica `LOCAL_AI_WORKFLOW.md`: `CURRENT_TASK.md` manda y no se avanza de tarea por iniciativa propia.
-- El commit inicial y la rama `develop` quedan pendientes de confirmación explícita del usuario.
+- Con confirmación explícita del usuario: commit inicial `e04f972`, rama `develop` creada, `main` y `develop` empujadas a `origin` con tracking de upstream.
+- TASK 00.001 CERRADA (2026-08-27). Siguiente: TASK 00.002 — Crear proyecto Laravel (requiere autorización explícita).

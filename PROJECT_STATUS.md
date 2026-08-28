@@ -4,10 +4,10 @@
 00 - Preparación del Proyecto
 
 ## Completed
-- (ninguno todavía)
+- TASK 00.001 — Crear repositorio (2026-08-27): commit inicial `e04f972`, ramas `main` y `develop` empujadas a `origin`.
 
 ## Current
-- TASK 00.001 — Crear repositorio
+- (ninguna — TASK 00.001 cerrada; pendiente autorización para iniciar TASK 00.002)
 
 ## Blocked
 - Ninguno
